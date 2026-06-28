@@ -1,0 +1,24 @@
+{
+  "flowName": "Busqueda binaria codeless",
+  "description": "Flujo simulado de automatización sin código para validar una búsqueda binaria.",
+  "steps": [
+    {
+      "action": "input",
+      "field": "array",
+      "value": "[1,2,3,4,5]"
+    },
+    {
+      "action": "input",
+      "field": "target",
+      "value": "3"
+    },
+    {
+      "action": "click",
+      "target": "executeButton"
+    },
+    {
+      "action": "assert",
+      "expected": "2"
+    }
+  ]
+}

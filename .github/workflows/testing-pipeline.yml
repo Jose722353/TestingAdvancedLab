@@ -1,0 +1,50 @@
+name: Advanced Testing Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  testing:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Compilar TypeScript
+        run: npm run build
+
+      - name: Pruebas unitarias e integración con Jasmine
+        run: npm test
+
+      - name: Cobertura con Istanbul
+        run: npm run coverage
+
+      - name: Mutation testing con Stryker
+        run: npm run mutation
+
+      - name: Métricas avanzadas
+        run: npm run metrics
+
+      - name: Detección de flaky tests
+        run: npm run flaky
+
+      - name: Pruebas combinatorias
+        run: npm run combinatorial
+
+      - name: Modelo predictivo
+        run: npm run predictive
+
+      - name: Automatización codeless simulada
+        run: npm run codeless

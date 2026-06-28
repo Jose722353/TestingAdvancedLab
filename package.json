@@ -1,0 +1,35 @@
+{
+  "name": "testingadvancedlab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "build": "tsc",
+  "test": "npm run build && jasmine --config=jasmine.json",
+  "coverage": "npm run build && nyc --reporter=text --reporter=html jasmine --config=jasmine.json",
+  "mutation": "stryker run",
+  "metrics": "ts-node src/metrics/metricsCollector.ts",
+  "flaky": "ts-node src/metrics/flakyDetector.ts",
+  "combinatorial": "ts-node src/combinatorial/combinatorialGenerator.ts",
+  "predictive": "ts-node src/predictive/reliabilityModel.ts",
+  "codeless": "ts-node src/codeless/flowRunner.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@stryker-mutator/core": "^9.6.1",
+    "@stryker-mutator/jasmine-runner": "^9.6.1",
+    "@types/jasmine": "^6.0.0",
+    "@types/node": "^26.0.1",
+    "fast-check": "^4.8.0",
+    "jasmine": "^6.3.0",
+    "nyc": "^18.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1"
+  }
+}

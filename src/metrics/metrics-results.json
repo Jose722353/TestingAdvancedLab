@@ -1,0 +1,27 @@
+[
+  {
+    "file": "binarySearch.spec.ts",
+    "cyclomaticComplexity": 1,
+    "estimatedRisk": "Bajo"
+  },
+  {
+    "file": "contractBinarySearch.spec.ts",
+    "cyclomaticComplexity": 4,
+    "estimatedRisk": "Bajo"
+  },
+  {
+    "file": "generatedTypes.spec.ts",
+    "cyclomaticComplexity": 1,
+    "estimatedRisk": "Bajo"
+  },
+  {
+    "file": "integration.spec.ts",
+    "cyclomaticComplexity": 1,
+    "estimatedRisk": "Bajo"
+  },
+  {
+    "file": "propertyBinarySearch.spec.ts",
+    "cyclomaticComplexity": 2,
+    "estimatedRisk": "Bajo"
+  }
+]

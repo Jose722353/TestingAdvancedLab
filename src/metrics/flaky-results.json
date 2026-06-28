@@ -1,0 +1,13 @@
+{
+  "executions": 5,
+  "passed": 5,
+  "failed": 0,
+  "flaky": false,
+  "results": [
+    "PASSED",
+    "PASSED",
+    "PASSED",
+    "PASSED",
+    "PASSED"
+  ]
+}
